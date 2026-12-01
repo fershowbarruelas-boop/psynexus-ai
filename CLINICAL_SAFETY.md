@@ -1,0 +1,4 @@
+# Clinical safety
+Prototype is restricted to synthetic scenarios. No monitoring, diagnosis, clinical triage, autonomous notifications or emergency response. A missing observation never implies safety. No suicide probability, risk tier or lie score.
+For future supervised clinical use: explicit patient consent; clinician present; clear escalation responsibility; local emergency pathway; clinician review of direct expressions of self-harm; direct assessment when concerned regardless of software output; documented follow-up and collaboratively developed safety plan. For imminent danger follow local emergency procedures without waiting for software. No automatic contact of relatives or authorities. Review NIMH ASQ and NICE NG225 before implementing any instrument.
+Release gate: clinical lead, ethics review, privacy assessment, regulatory review, external validation, failure-mode testing and incident-response plan. All currently pending.

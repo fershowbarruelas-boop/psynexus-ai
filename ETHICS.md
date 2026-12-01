@@ -1,0 +1,2 @@
+# Ethics / Ética
+Voluntary informed consent, data minimization, withdrawal, accessibility, fairness, patient dignity, human oversight. No covert recording, deception verdicts, profiling or punitive uses. Never commit patient data, recordings, credentials or case notes to GitHub. Synthetic data must be labeled. Future research requires independent review and lawful processing. No claim of clinical efficacy before evidence.

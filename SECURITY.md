@@ -1,0 +1,2 @@
+# Security
+Report vulnerabilities privately to the repository maintainer through an enabled private reporting channel (not yet configured). Do not include personal health data in reports. Current static prototype stores no data and sends no requests. Future releases require threat modeling, dependency scanning, encryption, authorization tests, retention/deletion tests and a privacy impact assessment. No production deployment authorized.

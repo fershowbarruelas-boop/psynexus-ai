@@ -1,0 +1,12 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {analyze,compare}=require('../src/research');
+test('explicit phrase retains source offset',()=>{const r=analyze('He pensado en quitarme la vida.');assert.equal(r.observations[0].module,'GUARDIAN');assert.equal(r.observations[0].offset,14)});
+test('English support',()=>assert.equal(analyze('I feel sad.').observations[0].label,'sadness vocabulary'));
+test('case insensitive',()=>assert.equal(analyze('ME PREOCUPA').observations.length,1));
+test('multiple observations',()=>assert.equal(analyze('Me preocupa. Me siento triste.').observations.length,2));
+test('negation still requires context',()=>assert.equal(analyze('No quiero quitarme la vida.').observations.length,1));
+test('no match does not imply safety',()=>{const r=analyze('Hola');assert.equal(r.observations.length,0);assert.match(r.notice,/do not establish safety/)});
+test('input bound',()=>assert.throws(()=>analyze('x'.repeat(20001))));
+test('different weekday vocabulary',()=>assert.equal(compare('Fue el martes','Fue el jueves').differentDayTerms,true));
+test('same weekday vocabulary',()=>assert.equal(compare('martes','MARTES').differentDayTerms,false));
+test('missing day is not a mismatch',()=>assert.equal(compare('martes','no recuerdo').differentDayTerms,false));
+test('comparison disclaimer',()=>assert.match(compare('lunes','jueves').notice,/not a contradiction/));
